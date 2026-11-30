@@ -37,3 +37,10 @@ This is a static site. Push the files to the `main` branch of the GitHub reposit
 The official contact email is info@marseintelli.co. Confirm authorized NVIDIA logo usage before public launch.
 
 The MARSE logo is used without the “a Mehala Group Company” tagline.
+
+
+## Phase 1 Immersive Visual Enhancement
+
+- Added optimized WebP cinematic background assets in `assets/backgrounds/`.
+- Integrated subtle background imagery and contrast overlays into Hero, AI in Action, Advanced Computing and Industries.
+- Existing section content, headings, layout, ecosystem/System View and functionality are preserved.

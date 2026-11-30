@@ -420,3 +420,16 @@ footer { background:#050606; color:#8b8f92; border-top:1px solid rgba(255,255,25
   .process-step p { font-size: 14px; }
   .card-tags span { font-size: 9px; }
 }
+
+/* PHASE 1 — immersive visual layers (content/layout intentionally preserved) */
+.hero { background-image:linear-gradient(90deg,rgba(8,9,10,.97) 0%,rgba(8,9,10,.88) 42%,rgba(8,9,10,.35) 100%),url('assets/backgrounds/hero.webp'); background-size:cover; background-position:center; }
+.hero::after { content:""; position:absolute; inset:0; pointer-events:none; background:linear-gradient(0deg,rgba(8,9,10,.72),transparent 32%),radial-gradient(ellipse at 70% 45%,rgba(239,43,47,.08),transparent 50%); z-index:1; }
+.ai-section { background-image:linear-gradient(180deg,rgba(239,238,233,.94),rgba(239,238,233,.97)),url('assets/backgrounds/ai.webp'); background-size:cover; background-position:center; }
+.compute-section { background-image:linear-gradient(90deg,rgba(14,16,17,.96),rgba(14,16,17,.86)),url('assets/backgrounds/compute.webp'); background-size:cover; background-position:center; }
+.industry-section { background-image:linear-gradient(180deg,rgba(244,243,239,.95),rgba(244,243,239,.97)),url('assets/backgrounds/industry.webp'); background-size:cover; background-position:center; }
+@media (max-width:768px) {
+ .hero { background-position:60% center; }
+ .hero::before { background:linear-gradient(180deg,rgba(8,9,10,.96),rgba(8,9,10,.80)); }
+ .ai-section,.compute-section,.industry-section { background-position:center; }
+}
+@media (prefers-reduced-motion:reduce) { .hero::after { transition:none; animation:none; } }
